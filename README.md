@@ -5,25 +5,27 @@
 
 ### AI & Machine Learning Enthusiast • Software Developer • Computer Science Student
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=Building+AI-powered+Applications;Software+Engineering;Machine+Learning;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1200&color=00C2FF&center=true&vCenter=true&width=700&lines=Building+AI-powered+Applications;Software+Engineering;Machine+Learning;Always+Learning+Something+New" alt="Typing SVG"/>
 
----
+<br>
 
 *"Turning ideas into intelligent software."*
 
 </div>
 
+---
+
 # 🚀 About Me
 
-I'm a Computer Science student passionate about **Artificial Intelligence**, **Machine Learning**, and **Software Engineering**.
+I'm a Computer Science student passionate about building intelligent software through **Artificial Intelligence**, **Machine Learning**, and **Software Engineering**.
 
-I enjoy designing software that is not only functional, but intelligent, scalable, and impactful.
+I enjoy solving challenging problems, learning modern technologies, and creating applications that combine clean engineering with intelligent algorithms.
 
-Currently I'm investing most of my time in:
+### 🌱 Currently Focused On
 
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 💻 Software Engineering
+- 🤖 Artificial Intelligence & Machine Learning
+- 💻 Software Development
+- 🧠 Data Structures & Algorithms
 - ☁️ Cloud Computing
 - 📚 GATE Computer Science
 - 🌍 Open Source
@@ -38,7 +40,7 @@ Currently I'm investing most of my time in:
 <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,mysql" />
 </p>
 
-### Frameworks
+### Frameworks & Libraries
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,bootstrap" />
@@ -68,41 +70,78 @@ Currently I'm investing most of my time in:
 
 # 🧠 Computer Science
 
-✔ Data Structures & Algorithms
-
-✔ Object-Oriented Programming
-
-✔ Database Management Systems
-
-✔ Operating Systems
-
-✔ Computer Networks
-
-✔ Software Engineering
-
-✔ Theory of Computation
-
-✔ Artificial Intelligence
-
-✔ Cloud Computing
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering
+- Theory of Computation
+- Artificial Intelligence
+- Cloud Computing
 
 ---
 
 # 🌟 Featured Projects
 
-| Project | Description |
-|----------|-------------|
-| 🎮 **Connect 4 AI** | AI-powered Connect 4 game using Minimax with Alpha-Beta Pruning and multiple difficulty levels. |
-| 🩸 **Blood Donation Management System** | MERN-based platform connecting donors, hospitals, and administrators. |
-| 🛡️ **Insurance Claim Verification AI** | Multimodal AI system for automated insurance claim verification. |
-| 🚀 **More Coming Soon...** | Building more AI, ML, and software engineering projects. |
+## 🎮 Connect 4 AI
+
+> An intelligent Connect 4 game featuring multiple AI difficulty levels using **Minimax with Alpha-Beta Pruning**.
+
+**Highlights**
+
+- Human vs AI gameplay
+- Multiple AI difficulty levels
+- Efficient game tree search
+- Python-based implementation
+
+**Repository**
+
+➡️ https://github.com/Alex-7605/Connect-4-With-Ai
+
+---
+
+## 🩸 Blood Donation Management System
+
+A MERN-stack application connecting donors, hospitals, and administrators.
+
+**Features**
+
+- Donor Management
+- Hospital Dashboard
+- Admin Panel
+- Authentication System
+
+---
+
+## 🛡️ Insurance Claim Verification AI
+
+An AI-powered multimodal claim verification system that analyzes images, conversations, and claim information.
+
+**Focus Areas**
+
+- Machine Learning
+- Computer Vision
+- Risk Assessment
+- Decision Support
+
+---
+
+## 🚀 More Projects Coming Soon
+
+I'm actively building projects in:
+
+- Artificial Intelligence
+- Machine Learning
+- Full-Stack Development
+- Software Engineering
 
 ---
 
 # 🎯 Current Focus
 
 | Area | Progress |
-|------|----------|
+|------|:--------:|
 | Artificial Intelligence | ████████████████████ 90% |
 | Machine Learning | ███████████████████░ 85% |
 | Software Engineering | ██████████████████░░ 82% |
@@ -148,11 +187,13 @@ Currently I'm investing most of my time in:
 <p align="center">
 
 <a href="https://github.com/Alex-7605">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
 
-<a href="https://linkedin.com">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://www.linkedin.com/">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
 </a>
 
 </p>
@@ -161,7 +202,7 @@ Currently I'm investing most of my time in:
 
 <div align="center">
 
-### Thanks for visiting my profile!
+### ⭐ Thanks for visiting my profile!
 
 *"Keep learning. Keep building. Keep improving."*
 
