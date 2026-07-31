@@ -1,84 +1,90 @@
-<div align="center">
+# ⭐ Featured Projects
 
-# 👋 Hi, I'm Alex Patel
+<table>
 
-### AI & Machine Learning Enthusiast • Software Developer • Computer Science Student
+<tr>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Building+AI-powered+Applications;Problem+Solver;Learning+Something+New+Every+Day;Future+AI+Engineer" alt="Typing SVG" />
+<td width="50%">
 
-<br>
+## 🎮 Connect 4 AI
 
-*"I enjoy building software that combines intelligent algorithms with clean engineering."*
+An intelligent Connect 4 game featuring multiple AI difficulty levels powered by Minimax with Alpha-Beta Pruning.
 
-</div>
+**Tech Stack**
 
----
+`Python` `Pygame` `AI`
 
-# 🚀 About Me
+**Highlights**
 
-I'm a **Computer Science student** passionate about building intelligent software and solving real-world problems through **Artificial Intelligence** and **Software Engineering**.
+- Human vs AI
+- Multiple Difficulty Levels
+- Minimax Algorithm
+- Alpha-Beta Pruning
 
-### 🌱 Currently Focused On
+🔗 Repository:
+https://github.com/Alex-7605/Connect-4-With-Ai
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 💻 Software Development
-- 🧠 Data Structures & Algorithms
-- ☁️ Cloud Computing
-- 📚 GATE Computer Science Preparation
-- 🌍 Open Source Contributions
+</td>
 
-### 🎯 My Goal
+<td width="50%">
 
-To become a highly skilled AI Engineer capable of designing intelligent, scalable, and impactful software solutions that solve real-world problems.
+## 🩸 Blood Donation Management System
 
----
+A full-stack platform connecting donors, hospitals, and administrators for efficient blood donation management.
 
-# 💻 Tech Stack
+**Tech Stack**
 
-## Languages
+`React` `Node.js` `Express` `MongoDB`
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,mysql" />
-</p>
+**Highlights**
 
-## Frameworks & Libraries
+- Donor Management
+- Hospital Dashboard
+- Admin Panel
+- Authentication
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,bootstrap" />
-</p>
+</td>
 
-## AI / Machine Learning
+</tr>
 
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-Learn
-- TensorFlow
+<tr>
 
-## Databases
+<td width="50%">
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
+## 🛡️ Insurance Claim Verification AI
 
-## Developer Tools
+An AI-powered system that analyzes insurance claims using multimodal evidence and machine learning techniques.
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
-</p>
+**Tech Stack**
 
----
+`Python` `Machine Learning`
 
-# 📚 Computer Science
+**Highlights**
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
+- Image Analysis
+- Claim Verification
+- Risk Assessment
+- AI Decision Support
+
+</td>
+
+<td width="50%">
+
+## 🚀 More Projects
+
+I'm continuously building projects in:
+
+- Artificial Intelligence
+- Machine Learning
 - Software Engineering
-- Theory of Computation
-- Cloud Computing
-- Artificial Intelligence Fundamentals
+- Full Stack Development
+
+👉 Visit my repositories to explore more.
+
+</td>
+
+</tr>
+
+</table>
 
 ---
