@@ -32,3 +32,53 @@ I'm a **Computer Science student** passionate about building intelligent softwar
 To become a highly skilled AI Engineer capable of designing intelligent, scalable, and impactful software solutions that solve real-world problems.
 
 ---
+
+# 💻 Tech Stack
+
+## Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,mysql" />
+</p>
+
+## Frameworks & Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,bootstrap" />
+</p>
+
+## AI / Machine Learning
+
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-Learn
+- TensorFlow
+
+## Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
+
+## Developer Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
+</p>
+
+---
+
+# 📚 Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering
+- Theory of Computation
+- Cloud Computing
+- Artificial Intelligence Fundamentals
+
+---
