@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Alex-7605/Alex-7605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Alex Patel 👋
 
-Here are some ideas to get you started:
+### AI & Machine Learning Enthusiast • Software Developer • Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+I enjoy building intelligent software, solving challenging problems, and continuously improving my skills in Artificial Intelligence, Machine Learning, and Full-Stack Development.
+</p>
+
+</div>
+
+---
