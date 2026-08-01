@@ -4,13 +4,17 @@
 
 ## Introduction
 
-Hi, I'm Alex Patel — a Computer Science student building a strong foundation in software engineering and artificial intelligence.
+Hi, I'm Alex Patel — a Computer Science student focused on building practical software and developing a strong foundation in artificial intelligence.
+
+<p>
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Alex-7605&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF&rank_icon=github" alt="Alex Patel's GitHub statistics" />
+</p>
 
 ## About Me
 
-I enjoy turning ideas into reliable, real-world software. My interests sit at the intersection of artificial intelligence, machine learning, and thoughtful software engineering.
+My work brings together software engineering, problem solving, and an interest in intelligent systems. I am learning by building complete applications—from interactive games and media tools to management systems.
 
-I am strengthening my problem-solving skills through hands-on projects while preparing for GATE and continuing to learn how intelligent systems are designed, built, and improved.
+I am currently deepening my understanding of machine learning and core computer science while preparing for GATE. My goal is to create dependable software that solves clear, real-world problems.
 
 ## Tech Stack
 
@@ -40,10 +44,10 @@ I am strengthening my problem-solving skills through hands-on projects while pre
 
 ## Featured Projects
 
-- [Connect 4 AI](https://github.com/Alex-7605/Connect-4-With-Ai)
-- Online Examination & Auto Evaluation System
-- Music Player
-- ATM Management System
+- [Connect 4 AI](https://github.com/Alex-7605/Connect-4-With-Ai) — a completed Connect 4 game with an AI opponent.
+- **Online Examination & Auto Evaluation System** — a completed system for conducting examinations and automating evaluation workflows.
+- **Music Player** — a completed application for browsing and playing music.
+- **ATM Management System** — a completed application that models core ATM operations.
 
 ## Currently Learning
 
