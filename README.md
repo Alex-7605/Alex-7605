@@ -152,7 +152,7 @@ I build because working software is the clearest way to test an idea. I enjoy mo
 Open to software engineering and AI/ML internship opportunities.
 
 <p>
-  <a href="https://github.com/Alex-7605">GitHub</a> · LinkedIn
+  <a href="https://github.com/Alex-7605">GitHub</a> · <a href="https://www.linkedin.com/in/alex-patel-333b94294/">LinkedIn</a>
 </p>
 
 <p align="center"><i>Building intelligent software, one well-reasoned system at a time.</i></p>
