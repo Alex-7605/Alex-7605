@@ -9,6 +9,10 @@
 <p align="center">Building reliable software today while developing the foundations to create intelligent systems tomorrow.</p>
 
 <p align="center">
+  <code>AI &amp; ML</code> &nbsp;·&nbsp; <code>SOFTWARE ENGINEERING</code> &nbsp;·&nbsp; <code>PROBLEM SOLVING</code>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=AI+%26+machine-learning+foundations.;Thoughtful+software+engineering.;Real-world+problems%2C+well-structured+solutions." alt="AI and machine-learning foundations. Thoughtful software engineering. Real-world problems, well-structured solutions." />
 </p>
 
@@ -16,11 +20,21 @@
   <a href="#about">About</a> · <a href="#technical-toolkit">Toolkit</a> · <a href="#featured-projects">Projects</a> · <a href="#github-statistics">Activity</a> · <a href="#connect">Contact</a>
 </p>
 
+---
+
+<sub>01 / PROFILE</sub>
+
 ## About
 
 I am a Computer Science student interested in the point where rigorous software engineering meets artificial intelligence. AI appeals to me because it turns data, algorithms, and thoughtful system design into software that can reason about a problem and improve the experience around it.
 
 I build because working software is the clearest way to test an idea. I enjoy moving from problem definition to implementation—designing the logic, shaping an interface, testing behaviour, and refining the result until it is dependable. My motivation is to create useful systems, develop strong engineering judgment, and keep learning through deliberate practice.
+
+<p align="center"><code>BUILD WITH INTENT</code> &nbsp;→&nbsp; <code>TEST THE DETAILS</code> &nbsp;→&nbsp; <code>IMPROVE THE SYSTEM</code></p>
+
+---
+
+<sub>02 / TOOLKIT</sub>
 
 ## Technical Toolkit
 
@@ -66,15 +80,31 @@ I build because working software is the clearest way to test an idea. I enjoy mo
   <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" />
 </p>
 
+---
+
+<sub>03 / FOUNDATIONS</sub>
+
 ## Core Computer Science
 
-> **Data Structures & Algorithms** — selecting appropriate structures, analysing trade-offs, and building efficient solutions.
+> **Data Structures & Algorithms**
+>
+> Selecting appropriate structures, analysing trade-offs, and building efficient solutions.
 
-> **Systems & Networks** — Operating Systems, DBMS, Computer Networks, and Cloud Computing fundamentals.
+> **Systems & Networks**
+>
+> Operating Systems, DBMS, Computer Networks, and Cloud Computing fundamentals.
 
-> **Software Construction** — Object-Oriented Programming, Software Engineering practices, and a testing-oriented mindset.
+> **Software Construction**
+>
+> Object-Oriented Programming, Software Engineering practices, and a testing-oriented mindset.
 
-> **Theory & Intelligence** — Theory of Computation and Artificial Intelligence foundations.
+> **Theory & Intelligence**
+>
+> Theory of Computation and Artificial Intelligence foundations.
+
+---
+
+<sub>04 / SELECTED WORK</sub>
 
 ## Featured Projects
 
@@ -118,19 +148,27 @@ I build because working software is the clearest way to test an idea. I enjoy mo
 >
 > **Repository:** Available on request
 
+---
+
+<sub>05 / DIRECTION</sub>
+
 ## Current Focus
 
-- Artificial Intelligence, Machine Learning, and Deep Learning foundations
-- Generative AI and Large Language Models
-- Cloud Computing and Docker
-- Open-source engineering practices
-- GATE Computer Science preparation
+- **Intelligence:** Artificial Intelligence, Machine Learning, and Deep Learning foundations
+- **Generative Systems:** Generative AI and Large Language Models
+- **Infrastructure:** Cloud Computing and Docker
+- **Engineering Practice:** Open-source habits, documentation, and testing
+- **Academic Depth:** GATE Computer Science preparation
 
 ## What I'm Working On
 
 - Deepening data structures, algorithms, systems, and theory through focused GATE preparation.
 - Building fluency with the machine-learning workflow: data preparation, experimentation, evaluation, and iteration.
 - Improving project quality through clearer documentation, testing, and maintainable software design.
+
+---
+
+<sub>06 / ACTIVITY</sub>
 
 ## GitHub Statistics
 
@@ -146,6 +184,10 @@ I build because working software is the clearest way to test an idea. I enjoy mo
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alex-7605&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="Alex Patel's GitHub contribution graph" />
 </p>
+
+---
+
+<sub>07 / CONNECT</sub>
 
 ## Connect
 
