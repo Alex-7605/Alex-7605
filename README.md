@@ -4,23 +4,25 @@
 
 <h1 align="center">Alex Patel</h1>
 
-<p align="center">Computer Science Student · Aspiring AI Engineer · Software Developer</p>
+<p align="center"><strong>Computer Science Student · Aspiring AI Engineer · Software Developer</strong></p>
+
+<p align="center">Building reliable software today while developing the foundations to create intelligent systems tomorrow.</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+intelligent%2C+reliable+software.;Exploring+machine+learning+and+real-world+systems.;Learning+continuously%2C+shipping+thoughtfully." alt="Building intelligent, reliable software. Exploring machine learning and real-world systems. Learning continuously, shipping thoughtfully." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=AI+%26+machine-learning+foundations.;Thoughtful+software+engineering.;Real-world+problems%2C+well-structured+solutions." alt="AI and machine-learning foundations. Thoughtful software engineering. Real-world problems, well-structured solutions." />
 </p>
 
-## Introduction
+<p align="center">
+  <a href="#about">About</a> · <a href="#technical-toolkit">Toolkit</a> · <a href="#featured-projects">Projects</a> · <a href="#github-statistics">Activity</a> · <a href="#connect">Contact</a>
+</p>
 
-I am a Computer Science student building practical software at the intersection of artificial intelligence, machine learning, and software engineering. I care about clear problem definition, reliable implementation, and the discipline of improving a system one iteration at a time.
+## About
 
-## About Me
+I am a Computer Science student interested in the point where rigorous software engineering meets artificial intelligence. AI appeals to me because it turns data, algorithms, and thoughtful system design into software that can reason about a problem and improve the experience around it.
 
-I learn best by taking ideas through to working software: designing the logic, building the interface, testing behaviour, and refining the result. My current work spans algorithmic problem solving, desktop and web applications, and the foundations needed to build intelligent systems responsibly.
+I build because working software is the clearest way to test an idea. I enjoy moving from problem definition to implementation—designing the logic, shaping an interface, testing behaviour, and refining the result until it is dependable. My motivation is to create useful systems, develop strong engineering judgment, and keep learning through deliberate practice.
 
-Alongside project work, I am preparing for GATE and strengthening the computer science fundamentals behind good engineering decisions. I am especially interested in how machine learning can be combined with solid software design to solve useful, real-world problems.
-
-## Tech Stack
+## Technical Toolkit
 
 **Languages**
 
@@ -28,10 +30,16 @@ Alongside project work, I am preparing for GATE and strengthening the computer s
   <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,mysql&theme=dark" alt="Java, Python, JavaScript, HTML, CSS, SQL" />
 </p>
 
-**Frameworks**
+**Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,bootstrap&theme=dark" alt="React, Node.js, Express, Flask, Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=javascript,html,css,react,bootstrap&theme=dark" alt="JavaScript, HTML, CSS, React, Bootstrap" />
+</p>
+
+**Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" alt="Node.js, Express, Flask" />
 </p>
 
 **Machine Learning & Data**
@@ -46,54 +54,83 @@ Alongside project work, I am preparing for GATE and strengthening the computer s
   <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB, MySQL" />
 </p>
 
-**Tools**
+**Developer Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Git, GitHub, VS Code, Docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
 </p>
 
-## Computer Science Foundations
+**Cloud & Containers**
 
-- **Problem solving:** Data Structures, Algorithms, and Object-Oriented Programming.
-- **Systems:** Operating Systems, DBMS, Computer Networks, and Cloud Computing.
-- **Engineering:** Software Engineering, testing mindset, and structured application design.
-- **Theory & AI:** Theory of Computation and Artificial Intelligence fundamentals.
+<p>
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" />
+</p>
+
+## Core Computer Science
+
+> **Data Structures & Algorithms** — selecting appropriate structures, analysing trade-offs, and building efficient solutions.
+
+> **Systems & Networks** — Operating Systems, DBMS, Computer Networks, and Cloud Computing fundamentals.
+
+> **Software Construction** — Object-Oriented Programming, Software Engineering practices, and a testing-oriented mindset.
+
+> **Theory & Intelligence** — Theory of Computation and Artificial Intelligence foundations.
 
 ## Featured Projects
 
 > ### [Connect 4 AI](https://github.com/Alex-7605/Connect-4-With-Ai)
 >
-> A Python desktop implementation of Connect 4 with player-vs-player and player-vs-AI modes. The AI uses minimax search, alpha-beta pruning, tactical move ordering, and a transposition cache across five difficulty levels.
+> A feature-rich Python desktop implementation of Connect 4 with player-vs-player and player-vs-AI modes.
 >
-> **Stack:** Python · Tkinter · Minimax · Alpha-Beta Pruning · Unit Tests
+> **Technologies:** Python · Tkinter · Minimax · Alpha-Beta Pruning · Unit Tests
+>
+> **Highlights:** Five AI difficulty levels, tactical move ordering, a transposition cache, animated play, replay, and match analysis.
+>
 > **Repository:** [View project →](https://github.com/Alex-7605/Connect-4-With-Ai)
 
 > ### Online Examination & Auto Evaluation System
 >
-> A completed examination workflow project focused on delivering assessments and streamlining evaluation.
+> A completed examination workflow project for conducting assessments and streamlining evaluation.
 >
-> **Focus:** Examination management · Automated evaluation
+> **Technologies:** Details will be published with the repository.
+>
+> **Highlights:** Examination management and automated evaluation workflows.
+>
 > **Repository:** Available on request
 
 > ### Music Player
 >
-> A completed application focused on browsing, selecting, and playing music through a dedicated user interface.
+> A completed application for browsing, selecting, and playing music through a dedicated interface.
 >
-> **Focus:** Media playback · User interface design
+> **Technologies:** Details will be published with the repository.
+>
+> **Highlights:** Media playback and user interface design.
+>
 > **Repository:** Available on request
 
 > ### ATM Management System
 >
-> A completed application that models core ATM operations and applies structured programming concepts to a familiar transaction workflow.
+> A completed application that models core ATM operations through structured transaction flows.
 >
-> **Focus:** Transaction flows · Application logic
+> **Technologies:** Details will be published with the repository.
+>
+> **Highlights:** Transaction-oriented application logic and structured user flows.
+>
 > **Repository:** Available on request
 
-## Currently Learning
+## Current Focus
 
-- Machine Learning and Deep Learning
+- Artificial Intelligence, Machine Learning, and Deep Learning foundations
 - Generative AI and Large Language Models
 - Cloud Computing and Docker
+- Open-source engineering practices
+- GATE Computer Science preparation
+
+## What I'm Working On
+
+- Deepening data structures, algorithms, systems, and theory through focused GATE preparation.
+- Building fluency with the machine-learning workflow: data preparation, experimentation, evaluation, and iteration.
+- Improving project quality through clearer documentation, testing, and maintainable software design.
 
 ## GitHub Statistics
 
@@ -112,6 +149,10 @@ Alongside project work, I am preparing for GATE and strengthening the computer s
 
 ## Connect
 
-For software engineering and AI/ML opportunities, connect with me on [GitHub](https://github.com/Alex-7605) or LinkedIn.
+Open to software engineering and AI/ML internship opportunities.
 
-<p align="center"><i>Building intelligent software one project at a time.</i></p>
+<p>
+  <a href="https://github.com/Alex-7605">GitHub</a> · LinkedIn
+</p>
+
+<p align="center"><i>Building intelligent software, one well-reasoned system at a time.</i></p>
