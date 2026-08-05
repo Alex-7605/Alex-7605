@@ -198,3 +198,13 @@ Open to software engineering and AI/ML internship opportunities.
 </p>
 
 <p align="center"><i>Building intelligent software, one well-reasoned system at a time.</i></p>
+
+---
+
+## Public Project Index
+
+| Project | Focus | Stack |
+| --- | --- | --- |
+| [Connect 4 with AI](https://github.com/Alex-7605/Connect-4-With-Ai) | Search-based game AI | Python, Tkinter, minimax |
+| [Blood Donation Management System](https://github.com/Alex-7605/Blood_Donation_System) | Donation workflows and decision support | React, Node.js, FastAPI |
+| [Smart Traffic Violation System](https://github.com/Alex-7605/Online_Traffic_Violation) | Fine management and analytics | React, Flask, Supabase |
