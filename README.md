@@ -22,6 +22,26 @@
 
 ---
 
+## Start here
+
+I build projects that turn a clearly scoped problem into a usable product: a dependable interface, explicit application logic, and enough testing or analysis to show how it behaves. The three live project repositories below are the quickest way to explore that work.
+
+| Project | In one line | Best starting point |
+| --- | --- | --- |
+| [Connect 4 with AI](https://github.com/Alex-7605/Connect-4-With-Ai) | A polished desktop game that uses search-based AI to choose moves. | Read the game loop and AI decision diagrams. |
+| [Blood Donation Management System](https://github.com/Alex-7605/Blood_Donation_System) | A multi-service donation platform with ML-assisted decision support. | Read the service architecture and local-run guide. |
+| [Smart Traffic Violation System](https://github.com/Alex-7605/Online_Traffic_Violation) | A role-aware fine-management and analytics web app. | Read the role flow and fine-rule explanation. |
+
+```mermaid
+flowchart LR
+    P[Problem] --> D[Design the user flow]
+    D --> B[Build the application]
+    B --> T[Test and refine]
+    T --> E[Explain the outcome]
+```
+
+Each project README is written as a short guided tour: what it solves, how its pieces fit together, and how to run or inspect it.
+
 <sub>01 / PROFILE</sub>
 
 ## About
